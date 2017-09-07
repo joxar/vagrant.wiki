@@ -26,8 +26,49 @@
 
 # 接続
 `vagrant ssh`
-
-`sudo yum -y install httpd`
+`sudo /bin/systemctl start httpd.service`
 `sudo chkconfig httpd on`
-`sudo service iptables stop`
+`sudo service firewalld stop`
 `sudo chkconfig iptables off`
+
+# サイトを立ち上げる
+## ホームページ書いておく
+`cd /var/www/html`
+`sudo vi index.html`
+`cat index.html`
+
+## プライベートネットワークの有効化
+Vagrantfileの編集（config.vm.network :private_network, ip: "192.168.33.10"）
+`vagrant reload`
+
+# ディレクトリ共有
+`vagrant ssh`
+`cd /vagrant/`
+`ls`
+Vagrantfile
+## ローカルと共有されているディレクトリにリンクを貼る
+`sudo ln -fs /vagrant /var/www/html`
+
+# プロビジョニング
+## Vagrantファイルに直書き
+`config.vm.provision :shell, :inline=> "echo hello world"`
+
+## Vagrantファイルからreference
+`sudo yum -y install httpd`
+`sudo /bin/systemctl start httpd.service`
+`sudo /bin/systemctl stop firewalld`
+で
+`vagrant provision`
+
+# BOXを作る
+## パッケージング
+`vagrant package`
+`vagrant box add ${boxname} package.box`
+`ls -l ~/.vagrant.d/boxes/`
+->OK
+->`rm package.box`
+
+# プラグイン
+`vagrant plugin list`
+`vagrant plugin -h`
+`vagrant pulugin install ${packagename}`
