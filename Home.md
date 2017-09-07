@@ -2,23 +2,23 @@
 `vagrant -h`
 # BOX操作
 ## BOX追加
-vagrant box add ${URL}
+`vagrant box add ${URL}`
 ## BOX一覧
-vagrant box list
+`vagrant box list`
 
 # BOZ内操作
 ## box初期化
-vagrant init hashicorp/precise64
+`vagrant init hashicorp/precise64`
 ## あげる - 下げる
-vagrant up
-vagrant halt
+`vagrant up`
+`vagrant halt`
 ## キャッシュ確認
-./.vagrant.d/boxes
+`./.vagrant.d/boxes`
 ## ステータス
-vagrant status
+`vagrant status`
 ## 一時停止 - 再開
-vagrant suspend
-vagrant resume
+`vagrant suspend
+vagrant resume`
 ## リロード
 vagrant reload
 ## 削除
