@@ -1,19 +1,16 @@
 # ヘルプ
 vagrant -h
-
-# BOX追加
+# BOX操作
+## BOX追加
 vagrant box add ${URL}
-
-# box初期化
-vagrant init hashicorp/precise64
-
-# あげる
-vagrant up
-
-# BOX一覧
+## BOX一覧
 vagrant box list
 
-# キャッシュ
+# BOZX## box初期化
+vagrant init hashicorp/precise64
+## あげる
+vagrant up
+## キャッシュ確認
 ./.vagrant.d/boxes
 
 # status
