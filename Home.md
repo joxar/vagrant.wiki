@@ -72,3 +72,19 @@ Vagrantfile
 `vagrant plugin list`
 `vagrant plugin -h`
 `vagrant pulugin install ${packagename}`
+
+# saharaプラグイン
+## on
+`vagrant sandbox on`
+`vagrant sandbox status`
+## ロールバック
+(変更-start)
+`vagrant ssh`
+`touch test.txt`
+`ls`
+`exit`
+(変更-end)
+`vagrant sandbox rollback`
+## コミット
+`vagrant suspend`
+`vagrant sandbox commit`
