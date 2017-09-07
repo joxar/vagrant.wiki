@@ -17,17 +17,17 @@
 ## ステータス
 `vagrant status`
 ## 一時停止 - 再開
-`vagrant suspend
-vagrant resume`
+`vagrant suspend`
+`vagrant resume`
 ## リロード
-vagrant reload
+`vagrant reload`
 ## 削除
-vagrant destroy
+`vagrant destroy`
 
 # 接続
-vagrant ssh
+`vagrant ssh`
 
-sudo yum -y install httpd
-sudo chkconfig httpd on
-sudo service iptables stop
-sudo chkconfig iptables off
+`sudo yum -y install httpd`
+`sudo chkconfig httpd on`
+`sudo service iptables stop`
+`sudo chkconfig iptables off`
