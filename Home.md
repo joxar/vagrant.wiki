@@ -1,5 +1,7 @@
 # ヘルプ
-`vagrant -h`
+```
+vagrant -h
+```
 
 # BOX操作
 ## BOX追加
