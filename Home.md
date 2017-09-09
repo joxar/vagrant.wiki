@@ -88,8 +88,8 @@ config.vm.provision :shell, :inline=> "echo hello world"
 ```
 
 ## Vagrantファイルからreference
-````
-udo yum -y install httpd
+```
+sudo yum -y install httpd
 sudo /bin/systemctl start httpd.service
 sudo /bin/systemctl stop firewalld
 ```
