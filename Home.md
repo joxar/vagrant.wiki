@@ -6,7 +6,7 @@ vagrant -h
 # BOX操作
 ## BOX追加
 ```
-vagrant box add ${URL}
+vagrant box add ${boxname} ${URL}
 ```
 ## BOX一覧
 ```
